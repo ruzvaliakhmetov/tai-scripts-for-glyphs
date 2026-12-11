@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyphData>
+  <glyph unicode="1E6C0" name="laitay.k" category="Letter" />
+  <glyph unicode="1E6C1" name="laitay.g" category="Letter" />
+  <glyph unicode="1E6C2" name="laitay.kh" category="Letter" />
+  <glyph unicode="1E6C3" name="laitay.gh" category="Letter" />
+  <glyph unicode="1E6C4" name="laitay.hk" category="Letter" />
+  <glyph unicode="1E6C5" name="laitay.ng" category="Letter" />
+  <glyph unicode="1E6C6" name="laitay.c" category="Letter" />
+  <glyph unicode="1E6C7" name="laitay.s" category="Letter" />
+  <glyph unicode="1E6C8" name="laitay.z" category="Letter" />
+  <glyph unicode="1E6C9" name="laitay.hny" category="Letter" />
+  <glyph unicode="1E6CA" name="laitay.ny" category="Letter" />
+  <glyph unicode="1E6CB" name="laitay.nd" category="Letter" />
+  <glyph unicode="1E6CC" name="laitay.t" category="Letter" />
+  <glyph unicode="1E6CD" name="laitay.d" category="Letter" />
+  <glyph unicode="1E6CE" name="laitay.th" category="Letter" />
+  <glyph unicode="1E6CF" name="laitay.n" category="Letter" />
+  <glyph unicode="1E6D0" name="laitay.mb" category="Letter" />
+  <glyph unicode="1E6D1" name="laitay.p" category="Letter" />
+  <glyph unicode="1E6D2" name="laitay.b" category="Letter" />
+  <glyph unicode="1E6D3" name="laitay.ph" category="Letter" />
+  <glyph unicode="1E6D4" name="laitay.f" category="Letter" />
+  <glyph unicode="1E6D5" name="laitay.v" category="Letter" />
+  <glyph unicode="1E6D6" name="laitay.m" category="Letter" />
+  <glyph unicode="1E6D7" name="laitay.hy" category="Letter" />
+  <glyph unicode="1E6D8" name="laitay.l" category="Letter" />
+  <glyph unicode="1E6D9" name="laitay.w" category="Letter" />
+  <glyph unicode="1E6DA" name="laitay.h" category="Letter" />
+  <glyph unicode="1E6DB" name="laitay.rh" category="Letter" />
+  <glyph unicode="1E6DC" name="laitay.a" category="Letter" />
+  <glyph unicode="1E6DD" name="laitay.kw" category="Letter" />
+  <glyph unicode="1E6DE" name="laitay.gw" category="Letter" />
+  <glyph unicode="1E6E0" name="laitay.aa" category="Letter" />
+  <glyph unicode="1E6E1" name="laitay.i" category="Letter" />
+  <glyph unicode="1E6E2" name="laitay.ue.closed" category="Letter" />
+  <glyph unicode="1E6E3" name="laitay.ue" category="Mark" subCategory="Nonspacing" />
+  <glyph unicode="1E6E4" name="laitay.u" category="Letter" />
+  <glyph unicode="1E6E5" name="laitay.e" category="Letter" />
+  <glyph unicode="1E6E6" name="laitay.au" category="Mark" subCategory="Nonspacing" />
+  <glyph unicode="1E6E7" name="laitay.ou" category="Letter" />
+  <glyph unicode="1E6E8" name="laitay.ei" category="Letter" />
+  <glyph unicode="1E6E9" name="laitay.ia" category="Letter" />
+  <glyph unicode="1E6EA" name="laitay.uea" category="Letter" />
+  <glyph unicode="1E6EB" name="laitay.ua" category="Letter" />
+  <glyph unicode="1E6EC" name="laitay.o" category="Letter" />
+  <glyph unicode="1E6ED" name="laitay.oe" category="Letter" />
+  <glyph unicode="1E6EE" name="laitay.ai" category="Mark" subCategory="Nonspacing" />
+  <glyph unicode="1E6EF" name="laitay.ang" category="Mark" subCategory="Nonspacing" />
+  <glyph unicode="1E6F0" name="laitay.an" category="Letter" />
+  <glyph unicode="1E6F1" name="laitay.am" category="Letter" />
+  <glyph unicode="1E6F2" name="laitay.ag" category="Letter" />
+  <glyph unicode="1E6F3" name="laitay.ad" category="Letter" />
+  <glyph unicode="1E6F4" name="laitay.ab" category="Letter" />
+  <glyph unicode="1E6F5" name="laitay.om" category="Mark" subCategory="Nonspacing" />
+  <glyph unicode="1E6FE" name="laitay.mueang" category="Symbol" />
+  <glyph unicode="1E6FF" name="laitay.repeat" category="Letter" />
+</glyphData>
