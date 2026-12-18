@@ -14,37 +14,37 @@
 					<string>Consonants</string>
 					<key>list</key>
 					<array>
-						<string>laitay.k</string>
-						<string>laitay.g</string>
-						<string>laitay.kh</string>
-						<string>laitay.gh</string>
-						<string>laitay.hk</string>
-						<string>laitay.ng</string>
-						<string>laitay.c</string>
-						<string>laitay.s</string>
-						<string>laitay.z</string>
-						<string>laitay.hny</string>
-						<string>laitay.ny</string>
-						<string>laitay.nd</string>
-						<string>laitay.t</string>
-						<string>laitay.d</string>
-						<string>laitay.th</string>
-						<string>laitay.n</string>
-						<string>laitay.mb</string>
-						<string>laitay.p</string>
-						<string>laitay.b</string>
-						<string>laitay.ph</string>
-						<string>laitay.f</string>
-						<string>laitay.v</string>
-						<string>laitay.m</string>
-						<string>laitay.hy</string>
-						<string>laitay.l</string>
-						<string>laitay.w</string>
-						<string>laitay.h</string>
-						<string>laitay.rh</string>
-						<string>laitay.a</string>
-						<string>laitay.kw</string>
-						<string>laitay.gw</string>
+						<string>koLow-taiyo</string>
+						<string>koHigh-taiyo</string>
+						<string>khoLow-taiyo</string>
+						<string>khoHigh-taiyo</string>
+						<string>go-taiyo</string>
+						<string>ngo-taiyo</string>
+						<string>co-taiyo</string>
+						<string>xoLow-taiyo</string>
+						<string>xoHigh-taiyo</string>
+						<string>nyoLow-taiyo</string>
+						<string>nyoHigh-taiyo</string>
+						<string>do-taiyo</string>
+						<string>toLow-taiyo</string>
+						<string>toHigh-taiyo</string>
+						<string>tho-taiyo</string>
+						<string>no-taiyo</string>
+						<string>bo-taiyo</string>
+						<string>poLow-taiyo</string>
+						<string>poHigh-taiyo</string>
+						<string>pho-taiyo</string>
+						<string>foLow-taiyo</string>
+						<string>foHigh-taiyo</string>
+						<string>mo-taiyo</string>
+						<string>yo-taiyo</string>
+						<string>lo-taiyo</string>
+						<string>vo-taiyo</string>
+						<string>hoLow-taiyo</string>
+						<string>hoHigh-taiyo</string>
+						<string>qo-taiyo</string>
+						<string>kvoLow-taiyo</string>
+						<string>kvoHigh-taiyo</string>
 					</array>
 				</dict>
 				<dict>
@@ -52,20 +52,20 @@
 					<string>Vowels</string>
 					<key>list</key>
 					<array>
-						<string>laitay.aa</string>
-						<string>laitay.i</string>
-						<string>laitay.ue.closed</string>
-						<string>laitay.ue</string>
-						<string>laitay.u</string>
-						<string>laitay.e</string>
-						<string>laitay.au</string>
-						<string>laitay.ou</string>
-						<string>laitay.ei</string>
-						<string>laitay.ia</string>
-						<string>laitay.uea</string>
-						<string>laitay.ua</string>
-						<string>laitay.o</string>
-						<string>laitay.oe</string>
+						<string>aa-taiyo</string>
+						<string>i-taiyo</string>
+						<string>ue-taiyo</string>
+						<string>ueSign-taiyo</string>
+						<string>u-taiyo</string>
+						<string>ae-taiyo</string>
+						<string>auSign-taiyo</string>
+						<string>o-taiyo</string>
+						<string>e-taiyo</string>
+						<string>ia-taiyo</string>
+						<string>uea-taiyo</string>
+						<string>ua-taiyo</string>
+						<string>oo-taiyo</string>
+						<string>aue-taiyo</string>
 					</array>
 				</dict>
 				<dict>
@@ -73,14 +73,14 @@
 					<string>Finals</string>
 					<key>list</key>
 					<array>
-						<string>laitay.ai</string>
-						<string>laitay.ang</string>
-						<string>laitay.an</string>
-						<string>laitay.am</string>
-						<string>laitay.ag</string>
-						<string>laitay.ad</string>
-						<string>laitay.ab</string>
-						<string>laitay.om</string>
+						<string>aySign-taiyo</string>
+						<string>angSign-taiyo</string>
+						<string>an-taiyo</string>
+						<string>am-taiyo</string>
+						<string>ak-taiyo</string>
+						<string>at-taiyo</string>
+						<string>ap-taiyo</string>
+						<string>omSign-taiyo</string>
 					</array>
 				</dict>
 				<dict>
@@ -88,8 +88,8 @@
 					<string>Symbols</string>
 					<key>list</key>
 					<array>
-						<string>laitay.mueang</string>
-						<string>laitay.repeat</string>
+						<string>mueang-taiyo</string>
+						<string>xamLai-taiyo</string>
 					</array>
 				</dict>
 			</array>

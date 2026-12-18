@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyphData>
+  <glyph unicode="1950" name="ka-taile" category="Letter" script="taile" production="uni1950" description="TAI LE LETTER KA"/>
+  <glyph unicode="1951" name="xa-taile" category="Letter" script="taile" production="uni1951" description="TAI LE LETTER XA"/>
+  <glyph unicode="1952" name="nga-taile" category="Letter" script="taile" production="uni1952" description="TAI LE LETTER NGA"/>
+  <glyph unicode="1953" name="tsa-taile" category="Letter" script="taile" production="uni1953" description="TAI LE LETTER TSA"/>
+  <glyph unicode="1954" name="sa-taile" category="Letter" script="taile" production="uni1954" description="TAI LE LETTER SA"/>
+  <glyph unicode="1955" name="ya-taile" category="Letter" script="taile" production="uni1955" description="TAI LE LETTER YA"/>
+  <glyph unicode="1956" name="ta-taile" category="Letter" script="taile" production="uni1956" description="TAI LE LETTER TA"/>
+  <glyph unicode="1957" name="tha-taile" category="Letter" script="taile" production="uni1957" description="TAI LE LETTER THA"/>
+  <glyph unicode="1958" name="la-taile" category="Letter" script="taile" production="uni1958" description="TAI LE LETTER LA"/>
+  <glyph unicode="1959" name="pa-taile" category="Letter" script="taile" production="uni1959" description="TAI LE LETTER PA"/>
+  <glyph unicode="195A" name="pha-taile" category="Letter" script="taile" production="uni195A" description="TAI LE LETTER PHA"/>
+  <glyph unicode="195B" name="ma-taile" category="Letter" script="taile" production="uni195B" description="TAI LE LETTER MA"/>
+  <glyph unicode="195C" name="fa-taile" category="Letter" script="taile" production="uni195C" description="TAI LE LETTER FA"/>
+  <glyph unicode="195D" name="va-taile" category="Letter" script="taile" production="uni195D" description="TAI LE LETTER VA"/>
+  <glyph unicode="195E" name="ha-taile" category="Letter" script="taile" production="uni195E" description="TAI LE LETTER HA"/>
+  <glyph unicode="195F" name="qa-taile" category="Letter" script="taile" production="uni195F" description="TAI LE LETTER QA"/>
+  <glyph unicode="1960" name="kha-taile" category="Letter" script="taile" production="uni1960" description="TAI LE LETTER KHA"/>
+  <glyph unicode="1961" name="tsha-taile" category="Letter" script="taile" production="uni1961" description="TAI LE LETTER TSHA"/>
+  <glyph unicode="1962" name="na-taile" category="Letter" script="taile" production="uni1962" description="TAI LE LETTER NA"/>
+  <glyph unicode="1963" name="a-taile" category="Letter" script="taile" production="uni1963" description="TAI LE LETTER A"/>
+  <glyph unicode="1964" name="i-taile" category="Letter" script="taile" production="uni1964" description="TAI LE LETTER I"/>
+  <glyph unicode="1965" name="ee-taile" category="Letter" script="taile" production="uni1965" description="TAI LE LETTER EE"/>
+  <glyph unicode="1966" name="eh-taile" category="Letter" script="taile" production="uni1966" description="TAI LE LETTER EH"/>
+  <glyph unicode="1967" name="u-taile" category="Letter" script="taile" production="uni1967" description="TAI LE LETTER U"/>
+  <glyph unicode="1968" name="oo-taile" category="Letter" script="taile" production="uni1968" description="TAI LE LETTER OO"/>
+  <glyph unicode="1969" name="o-taile" category="Letter" script="taile" production="uni1969" description="TAI LE LETTER O"/>
+  <glyph unicode="196A" name="ue-taile" category="Letter" script="taile" production="uni196A" description="TAI LE LETTER UE"/>
+  <glyph unicode="196B" name="e-taile" category="Letter" script="taile" production="uni196B" description="TAI LE LETTER E"/>
+  <glyph unicode="196C" name="aue-taile" category="Letter" script="taile" production="uni196C" description="TAI LE LETTER AUE"/>
+  <glyph unicode="196D" name="ai-taile" category="Letter" script="taile" production="uni196D" description="TAI LE LETTER AI"/>
+  <glyph unicode="1970" name="tone2-taile" category="Letter" script="taile" production="uni1970" description="TAI LE LETTER TONE-2"/>
+  <glyph unicode="1971" name="tone3-taile" category="Letter" script="taile" production="uni1971" description="TAI LE LETTER TONE-3"/>
+  <glyph unicode="1972" name="tone4-taile" category="Letter" script="taile" production="uni1972" description="TAI LE LETTER TONE-4"/>
+  <glyph unicode="1973" name="tone5-taile" category="Letter" script="taile" production="uni1973" description="TAI LE LETTER TONE-5"/>
+  <glyph unicode="1974" name="tone6-taile" category="Letter" script="taile" production="uni1974" description="TAI LE LETTER TONE-6"/>
+</glyphData>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>languages</key>
+	<array>
+		<dict>
+			<key>name</key>
+			<string>Tai Le</string>
+			<key>subGroup</key>
+			<array>
+				<dict>
+					<key>name</key>
+					<string>Consonants</string>
+					<key>list</key>
+					<array>
+						<string>ka-taile</string>
+						<string>xa-taile</string>
+						<string>nga-taile</string>
+						<string>tsa-taile</string>
+						<string>sa-taile</string>
+						<string>ya-taile</string>
+						<string>ta-taile</string>
+						<string>tha-taile</string>
+						<string>la-taile</string>
+						<string>pa-taile</string>
+						<string>pha-taile</string>
+						<string>ma-taile</string>
+						<string>fa-taile</string>
+						<string>va-taile</string>
+						<string>ha-taile</string>
+						<string>qa-taile</string>
+						<string>kha-taile</string>
+						<string>tsha-taile</string>
+						<string>na-taile</string>
+					</array>
+				</dict>
+				<dict>
+					<key>name</key>
+					<string>Vowels</string>
+					<key>list</key>
+					<array>
+						<string>a-taile</string>
+						<string>i-taile</string>
+						<string>ee-taile</string>
+						<string>eh-taile</string>
+						<string>u-taile</string>
+						<string>oo-taile</string>
+						<string>o-taile</string>
+						<string>ue-taile</string>
+						<string>e-taile</string>
+						<string>aue-taile</string>
+						<string>ai-taile</string>
+					</array>
+				</dict>
+				<dict>
+					<key>name</key>
+					<string>Tone letters</string>
+					<key>list</key>
+					<array>
+						<string>tone2-taile</string>
+						<string>tone3-taile</string>
+						<string>tone4-taile</string>
+						<string>tone5-taile</string>
+						<string>tone6-taile</string>
+					</array>
+				</dict>
+			</array>
+			<key>icon</key>
+			<string>taiLeTemplate</string>
+		</dict>
+	</array>
+</dict>
+</plist>

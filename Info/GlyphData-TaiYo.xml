@@ -1,58 +1,58 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyphData>
-  <glyph unicode="1E6C0" name="laitay.k" category="Letter" />
-  <glyph unicode="1E6C1" name="laitay.g" category="Letter" />
-  <glyph unicode="1E6C2" name="laitay.kh" category="Letter" />
-  <glyph unicode="1E6C3" name="laitay.gh" category="Letter" />
-  <glyph unicode="1E6C4" name="laitay.hk" category="Letter" />
-  <glyph unicode="1E6C5" name="laitay.ng" category="Letter" />
-  <glyph unicode="1E6C6" name="laitay.c" category="Letter" />
-  <glyph unicode="1E6C7" name="laitay.s" category="Letter" />
-  <glyph unicode="1E6C8" name="laitay.z" category="Letter" />
-  <glyph unicode="1E6C9" name="laitay.hny" category="Letter" />
-  <glyph unicode="1E6CA" name="laitay.ny" category="Letter" />
-  <glyph unicode="1E6CB" name="laitay.nd" category="Letter" />
-  <glyph unicode="1E6CC" name="laitay.t" category="Letter" />
-  <glyph unicode="1E6CD" name="laitay.d" category="Letter" />
-  <glyph unicode="1E6CE" name="laitay.th" category="Letter" />
-  <glyph unicode="1E6CF" name="laitay.n" category="Letter" />
-  <glyph unicode="1E6D0" name="laitay.mb" category="Letter" />
-  <glyph unicode="1E6D1" name="laitay.p" category="Letter" />
-  <glyph unicode="1E6D2" name="laitay.b" category="Letter" />
-  <glyph unicode="1E6D3" name="laitay.ph" category="Letter" />
-  <glyph unicode="1E6D4" name="laitay.f" category="Letter" />
-  <glyph unicode="1E6D5" name="laitay.v" category="Letter" />
-  <glyph unicode="1E6D6" name="laitay.m" category="Letter" />
-  <glyph unicode="1E6D7" name="laitay.hy" category="Letter" />
-  <glyph unicode="1E6D8" name="laitay.l" category="Letter" />
-  <glyph unicode="1E6D9" name="laitay.w" category="Letter" />
-  <glyph unicode="1E6DA" name="laitay.h" category="Letter" />
-  <glyph unicode="1E6DB" name="laitay.rh" category="Letter" />
-  <glyph unicode="1E6DC" name="laitay.a" category="Letter" />
-  <glyph unicode="1E6DD" name="laitay.kw" category="Letter" />
-  <glyph unicode="1E6DE" name="laitay.gw" category="Letter" />
-  <glyph unicode="1E6E0" name="laitay.aa" category="Letter" />
-  <glyph unicode="1E6E1" name="laitay.i" category="Letter" />
-  <glyph unicode="1E6E2" name="laitay.ue.closed" category="Letter" />
-  <glyph unicode="1E6E3" name="laitay.ue" category="Mark" subCategory="Nonspacing" />
-  <glyph unicode="1E6E4" name="laitay.u" category="Letter" />
-  <glyph unicode="1E6E5" name="laitay.e" category="Letter" />
-  <glyph unicode="1E6E6" name="laitay.au" category="Mark" subCategory="Nonspacing" />
-  <glyph unicode="1E6E7" name="laitay.ou" category="Letter" />
-  <glyph unicode="1E6E8" name="laitay.ei" category="Letter" />
-  <glyph unicode="1E6E9" name="laitay.ia" category="Letter" />
-  <glyph unicode="1E6EA" name="laitay.uea" category="Letter" />
-  <glyph unicode="1E6EB" name="laitay.ua" category="Letter" />
-  <glyph unicode="1E6EC" name="laitay.o" category="Letter" />
-  <glyph unicode="1E6ED" name="laitay.oe" category="Letter" />
-  <glyph unicode="1E6EE" name="laitay.ai" category="Mark" subCategory="Nonspacing" />
-  <glyph unicode="1E6EF" name="laitay.ang" category="Mark" subCategory="Nonspacing" />
-  <glyph unicode="1E6F0" name="laitay.an" category="Letter" />
-  <glyph unicode="1E6F1" name="laitay.am" category="Letter" />
-  <glyph unicode="1E6F2" name="laitay.ag" category="Letter" />
-  <glyph unicode="1E6F3" name="laitay.ad" category="Letter" />
-  <glyph unicode="1E6F4" name="laitay.ab" category="Letter" />
-  <glyph unicode="1E6F5" name="laitay.om" category="Mark" subCategory="Nonspacing" />
-  <glyph unicode="1E6FE" name="laitay.mueang" category="Symbol" />
-  <glyph unicode="1E6FF" name="laitay.repeat" category="Letter" />
+  <glyph unicode="1E6C0" name="koLow-taiyo" category="Letter" script="taiyo" production="u1E6C0" altNames="laitay.k" description="TAI YO LETTER LOW KO"/>
+  <glyph unicode="1E6C1" name="koHigh-taiyo" category="Letter" script="taiyo" production="u1E6C1" altNames="laitay.g" description="TAI YO LETTER HIGH KO"/>
+  <glyph unicode="1E6C2" name="khoLow-taiyo" category="Letter" script="taiyo" production="u1E6C2" altNames="laitay.kh" description="TAI YO LETTER LOW KHO"/>
+  <glyph unicode="1E6C3" name="khoHigh-taiyo" category="Letter" script="taiyo" production="u1E6C3" altNames="laitay.gh" description="TAI YO LETTER HIGH KHO"/>
+  <glyph unicode="1E6C4" name="go-taiyo" category="Letter" script="taiyo" production="u1E6C4" altNames="laitay.hk" description="TAI YO LETTER GO"/>
+  <glyph unicode="1E6C5" name="ngo-taiyo" category="Letter" script="taiyo" production="u1E6C5" altNames="laitay.ng" description="TAI YO LETTER NGO"/>
+  <glyph unicode="1E6C6" name="co-taiyo" category="Letter" script="taiyo" production="u1E6C6" altNames="laitay.c" description="TAI YO LETTER CO"/>
+  <glyph unicode="1E6C7" name="xoLow-taiyo" category="Letter" script="taiyo" production="u1E6C7" altNames="laitay.s" description="TAI YO LETTER LOW XO"/>
+  <glyph unicode="1E6C8" name="xoHigh-taiyo" category="Letter" script="taiyo" production="u1E6C8" altNames="laitay.z" description="TAI YO LETTER HIGH XO"/>
+  <glyph unicode="1E6C9" name="nyoLow-taiyo" category="Letter" script="taiyo" production="u1E6C9" altNames="laitay.hny" description="TAI YO LETTER LOW NYO"/>
+  <glyph unicode="1E6CA" name="nyoHigh-taiyo" category="Letter" script="taiyo" production="u1E6CA" altNames="laitay.ny" description="TAI YO LETTER HIGH NYO"/>
+  <glyph unicode="1E6CB" name="do-taiyo" category="Letter" script="taiyo" production="u1E6CB" altNames="laitay.nd" description="TAI YO LETTER DO"/>
+  <glyph unicode="1E6CC" name="toLow-taiyo" category="Letter" script="taiyo" production="u1E6CC" altNames="laitay.t" description="TAI YO LETTER LOW TO"/>
+  <glyph unicode="1E6CD" name="toHigh-taiyo" category="Letter" script="taiyo" production="u1E6CD" altNames="laitay.d" description="TAI YO LETTER HIGH TO"/>
+  <glyph unicode="1E6CE" name="tho-taiyo" category="Letter" script="taiyo" production="u1E6CE" altNames="laitay.th" description="TAI YO LETTER THO"/>
+  <glyph unicode="1E6CF" name="no-taiyo" category="Letter" script="taiyo" production="u1E6CF" altNames="laitay.n" description="TAI YO LETTER NO"/>
+  <glyph unicode="1E6D0" name="bo-taiyo" category="Letter" script="taiyo" production="u1E6D0" altNames="laitay.mb" description="TAI YO LETTER BO"/>
+  <glyph unicode="1E6D1" name="poLow-taiyo" category="Letter" script="taiyo" production="u1E6D1" altNames="laitay.p" description="TAI YO LETTER LOW PO"/>
+  <glyph unicode="1E6D2" name="poHigh-taiyo" category="Letter" script="taiyo" production="u1E6D2" altNames="laitay.b" description="TAI YO LETTER HIGH PO"/>
+  <glyph unicode="1E6D3" name="pho-taiyo" category="Letter" script="taiyo" production="u1E6D3" altNames="laitay.ph" description="TAI YO LETTER PHO"/>
+  <glyph unicode="1E6D4" name="foLow-taiyo" category="Letter" script="taiyo" production="u1E6D4" altNames="laitay.f" description="TAI YO LETTER LOW FO"/>
+  <glyph unicode="1E6D5" name="foHigh-taiyo" category="Letter" script="taiyo" production="u1E6D5" altNames="laitay.v" description="TAI YO LETTER HIGH FO"/>
+  <glyph unicode="1E6D6" name="mo-taiyo" category="Letter" script="taiyo" production="u1E6D6" altNames="laitay.m" description="TAI YO LETTER MO"/>
+  <glyph unicode="1E6D7" name="yo-taiyo" category="Letter" script="taiyo" production="u1E6D7" altNames="laitay.hy" description="TAI YO LETTER YO"/>
+  <glyph unicode="1E6D8" name="lo-taiyo" category="Letter" script="taiyo" production="u1E6D8" altNames="laitay.l" description="TAI YO LETTER LO"/>
+  <glyph unicode="1E6D9" name="vo-taiyo" category="Letter" script="taiyo" production="u1E6D9" altNames="laitay.w" description="TAI YO LETTER VO"/>
+  <glyph unicode="1E6DA" name="hoLow-taiyo" category="Letter" script="taiyo" production="u1E6DA" altNames="laitay.h" description="TAI YO LETTER LOW HO"/>
+  <glyph unicode="1E6DB" name="hoHigh-taiyo" category="Letter" script="taiyo" production="u1E6DB" altNames="laitay.rh" description="TAI YO LETTER HIGH HO"/>
+  <glyph unicode="1E6DC" name="qo-taiyo" category="Letter" script="taiyo" production="u1E6DC" altNames="laitay.a" description="TAI YO LETTER QO"/>
+  <glyph unicode="1E6DD" name="kvoLow-taiyo" category="Letter" script="taiyo" production="u1E6DD" altNames="laitay.kw" description="TAI YO LETTER LOW KVO"/>
+  <glyph unicode="1E6DE" name="kvoHigh-taiyo" category="Letter" script="taiyo" production="u1E6DE" altNames="laitay.gw" description="TAI YO LETTER HIGH KVO"/>
+  <glyph unicode="1E6E0" name="aa-taiyo" category="Letter" script="taiyo" production="u1E6E0" altNames="laitay.aa" description="TAI YO LETTER AA"/>
+  <glyph unicode="1E6E1" name="i-taiyo" category="Letter" script="taiyo" production="u1E6E1" altNames="laitay.i" description="TAI YO LETTER I"/>
+  <glyph unicode="1E6E2" name="ue-taiyo" category="Letter" script="taiyo" production="u1E6E2" altNames="laitay.ue.closed" description="TAI YO LETTER UE"/>
+  <glyph unicode="1E6E3" name="ueSign-taiyo" category="Mark" subCategory="Nonspacing" script="taiyo" production="u1E6E3" altNames="laitay.ue" description="TAI YO SIGN UE"/>
+  <glyph unicode="1E6E4" name="u-taiyo" category="Letter" script="taiyo" production="u1E6E4" altNames="laitay.u" description="TAI YO LETTER U"/>
+  <glyph unicode="1E6E5" name="ae-taiyo" category="Letter" script="taiyo" production="u1E6E5" altNames="laitay.e" description="TAI YO LETTER AE"/>
+  <glyph unicode="1E6E6" name="auSign-taiyo" category="Mark" subCategory="Nonspacing" script="taiyo" production="u1E6E6" altNames="laitay.au" description="TAI YO SIGN AU"/>
+  <glyph unicode="1E6E7" name="o-taiyo" category="Letter" script="taiyo" production="u1E6E7" altNames="laitay.ou" description="TAI YO LETTER O"/>
+  <glyph unicode="1E6E8" name="e-taiyo" category="Letter" script="taiyo" production="u1E6E8" altNames="laitay.ei" description="TAI YO LETTER E"/>
+  <glyph unicode="1E6E9" name="ia-taiyo" category="Letter" script="taiyo" production="u1E6E9" altNames="laitay.ia" description="TAI YO LETTER IA"/>
+  <glyph unicode="1E6EA" name="uea-taiyo" category="Letter" script="taiyo" production="u1E6EA" altNames="laitay.uea" description="TAI YO LETTER UEA"/>
+  <glyph unicode="1E6EB" name="ua-taiyo" category="Letter" script="taiyo" production="u1E6EB" altNames="laitay.ua" description="TAI YO LETTER UA"/>
+  <glyph unicode="1E6EC" name="oo-taiyo" category="Letter" script="taiyo" production="u1E6EC" altNames="laitay.o" description="TAI YO LETTER OO"/>
+  <glyph unicode="1E6ED" name="aue-taiyo" category="Letter" script="taiyo" production="u1E6ED" altNames="laitay.oe" description="TAI YO LETTER AUE"/>
+  <glyph unicode="1E6EE" name="aySign-taiyo" category="Mark" subCategory="Nonspacing" script="taiyo" production="u1E6EE" altNames="laitay.ai" description="TAI YO SIGN AY"/>
+  <glyph unicode="1E6EF" name="angSign-taiyo" category="Mark" subCategory="Nonspacing" script="taiyo" production="u1E6EF" altNames="laitay.ang" description="TAI YO SIGN ANG"/>
+  <glyph unicode="1E6F0" name="an-taiyo" category="Letter" script="taiyo" production="u1E6F0" altNames="laitay.an" description="TAI YO LETTER AN"/>
+  <glyph unicode="1E6F1" name="am-taiyo" category="Letter" script="taiyo" production="u1E6F1" altNames="laitay.am" description="TAI YO LETTER AM"/>
+  <glyph unicode="1E6F2" name="ak-taiyo" category="Letter" script="taiyo" production="u1E6F2" altNames="laitay.ag" description="TAI YO LETTER AK"/>
+  <glyph unicode="1E6F3" name="at-taiyo" category="Letter" script="taiyo" production="u1E6F3" altNames="laitay.ad" description="TAI YO LETTER AT"/>
+  <glyph unicode="1E6F4" name="ap-taiyo" category="Letter" script="taiyo" production="u1E6F4" altNames="laitay.ab" description="TAI YO LETTER AP"/>
+  <glyph unicode="1E6F5" name="omSign-taiyo" category="Mark" subCategory="Nonspacing" script="taiyo" production="u1E6F5" altNames="laitay.om" description="TAI YO SIGN OM"/>
+  <glyph unicode="1E6FE" name="mueang-taiyo" category="Symbol" script="taiyo" production="u1E6FE" altNames="laitay.mueang" description="TAI YO SYMBOL MUEANG"/>
+  <glyph unicode="1E6FF" name="xamLai-taiyo" category="Letter" script="taiyo" production="u1E6FF" altNames="laitay.repeat" description="TAI YO XAM LAI"/>
 </glyphData>
